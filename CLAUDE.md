@@ -361,6 +361,8 @@ NODE_PATH=$(npm root -g) node tools/elshot.js "http://127.0.0.1:8765/elec/entrai
 ```
 `check.js` signale les erreurs console et tout débordement horizontal (1280 px et 375 px, clair et sombre).
 `node tools/check_i18n.js` vérifie la version anglaise (à lancer après toute modification de contenu).
+`python3 tools/check_fr.py` repère les titres, paragraphes et étiquettes restés en français dans les pages anglaises
+(`check_i18n.js` ne les voit pas : un titre de partie de `phys2/cours-2-circulaire.en.html` l'était resté jusqu'en décembre 2026).
 
 ## Mise en ligne
 
